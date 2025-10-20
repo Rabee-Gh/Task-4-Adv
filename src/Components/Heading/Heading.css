@@ -1,0 +1,48 @@
+.heading{
+    margin: 80px auto;
+}
+.heading .title {
+  margin-bottom: 8px;
+font-weight: 700;
+font-size: 39px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #222222;
+
+
+}
+
+.heading .subtitle {
+color: #22222280;
+font-weight: 400;
+font-size: 15px;
+line-height: 26px;
+letter-spacing: 0%;
+
+}
+
+ 
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.heading .title {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s ease-out 0.2s forwards;
+  position: relative;
+}
+
+.heading .subtitle {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s ease-out 0.4s forwards;
+}
+ 

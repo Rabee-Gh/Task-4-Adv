@@ -1,0 +1,119 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter";
+
+}
+
+
+
+
+a{
+  text-decoration: none;
+}
+ul{
+  list-style: none;
+}
+
+.container{
+  width: 89.7510%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+html {
+  font-size: 62.5%; 
+
+}
+
+
+
+body {
+
+  font-size: 1.6rem; 
+  
+}
+
+h1 {
+  font-size: 3.2rem;
+
+}
+
+p {
+  font-size: 1.6rem; 
+  
+}
+
+
+
+
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.6rem; 
+  }
+
+  p {
+    font-size: 1.5rem; 
+  }
+
+
+  }
+
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2.2rem; 
+  }
+
+  p {
+    font-size: 1.4rem; 
+  }
+
+  }
+
+
+
+
+
+#splash-screen {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100vw; 
+    height: 100vh; 
+    background-color: #FFFFFF; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999999;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.5s ease-out, visibility 0.5s ease-out; 
+    animation: back1 3s infinite;
+}
+
+#splash-screen.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.splash-logo {
+    max-width: 600px;
+    height: auto;
+    animation: pulse1 2s infinite  ;
+}
+
+@keyframes pulse1 {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+@keyframes back1 {
+    0% { background-color: #FFFFFF; }
+    100% { background-color: #EFF8FF; }
+}
